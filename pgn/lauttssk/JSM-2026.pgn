@@ -981,6 +981,27 @@ Kb3 44.Bc1 Kc3 45.Kf2 Nb3 46.Be3 Kxb2 47.Bxb6 Nd2 48.c5 Bxe4 49.Bxe4 Nxe4+
 [Site "Espoo FIN"]
 [Date "2026.11.28"]
 [Round "3"]
+[White "Männistö, Kari"]
+[Black "Salmela, Olli"]
+[Result "1/2-1/2"]
+[Section "III Division:4"]
+[Board "1"]
+[WhiteTeam "Lauttasaaren Suomalainen Shakkikerho 2"]
+[BlackTeam "Etelä-Vantaan Shakki 5"]
+
+1.d4 Nf6 2.Nf3 d5 3.Bf4 c5 4.e3 Nc6 5.c3 Qb6 6.b3 Bf5 7.Bd3 Be4 8.O-O e6 9.Qe2
+Be7 10.Nbd2 cxd4 11.exd4 Bxd3 12.Qxd3 h6 13.Rfe1 Rc8 14.Rac1 Ba3 15.Rc2 O-O
+16.Ne5 Nh5 17.Be3 Qc7 18.Nxc6 Qxc6 19.f4 Qd6 20.g3 Nf6 21.h3 h5 22.Rf1 Rc6
+23.c4 Bb4 24.c5 Qe7 25.Nf3 Ne4 26.Kg2 f6 27.g4 Qf7 28.g5 Rcc8 29.h4 Qg6 30.Kh2
+Qf5 31.Rg1 Nxg5 32.Qxf5 Nxf3+ 33.Kg3 exf5 34.Kxf3 Kf7 35.Rgc1 Ba3 36.Rd1 Rc6
+37.Bd2 b6 38.b4 a5 39.b5 Rcc8 40.c6 Bd6 41.Rdc1 Bc7 42.Rc3 Rfe8 43.Re3 Rxe3+
+44.Bxe3 Rh8 45.Rg1 Rh6 46.a4 Rg6 47.Rxg6 Kxg6 48.Ke2 Kf7 49.Kf2 Ke6 50.Bd2 Ke7
+51.Be3 Bd6 52.Kg2 1/2-1/2
+
+[Event "Finland Team Ch"]
+[Site "Espoo FIN"]
+[Date "2026.11.28"]
+[Round "3"]
 [White "Turunen, Tiina"]
 [Black "Koivusipilä, Hannes"]
 [Result "0-1"]
