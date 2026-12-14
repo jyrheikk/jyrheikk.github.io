@@ -398,3 +398,22 @@ Nd7 9.O-O g6 10.Bxf7+ Kxf7 11.Ng5+ Ke8 12.Nxe4 Bg7 13.Ng5 Qb6 14.Ne6 Bf6
 21.Ne4 Rd8 22.Rd1 Ne7 23.Nf2 Bb7 24.Ba2 e5 25.Qg5 Kf8? 26.Qh5? (26.Qxe5) Ng6
 27.c3 exd4 28.cxd4 Rxd4 29.Rxd4 Qxd4 30.Qf5 (30.Qb5) Ne5 31.Qc2 Qe3 32.h3 g6
 33.Kh2 h5 34.Bb1?? b3 35.Qc7 Nxf3+ 36.gxf3 Qxf2+ 37.Kh1 Bxf3# 0-1
+
+[Event "Casual Game"]
+[Site "Helsinki FIN"]
+[Date "2026.12.14"]
+[Round "-"]
+[White "Heikkinen, Jyrki"]
+[Black "Pyykönen, Jaakko"]
+[Result "1-0"]
+
+1.d4 d5 2.e4 c6 3.Nc3 dxe4 4.Bc4 Nf6 5.f3 g6 6.fxe4 Bg7 7.e5 Nd5 8.Nf3 Bg4
+9.O-O O-O 10.Ne4 Nd7 11.Be2 N7b6 12.c4 Nc7 13.Be3 f5 14.exf6 (14.Nc5) exf6
+15.Nc5 Rb8 16.Bf4 g5 17.Bg3 f5 18.Be5 (18.Bxc7) h6 19.Bxc7 Qxc7 20.Ne6 Qd7
+21.Nxf8 Rxf8 22.Ne5 Bxe5 23.dxe5 Bxe2 24.Qxe2 Qd4+ 25.Kh1 Nxc4 26.Rad1 Qe4
+27.Qxe4 fxe4 28.Rxf8+ Kxf8 29.Rd4 (29.Rd7) Nxe5 30.Rxe4 Nd7 31.Re6 h5 32.Rg6
+g4 33.Rh6 Ke7 34.Rxh5 a6 35.Kg1 b5 36.a4 Kd6 37.axb5 axb5 38.Kf2 Ne5 39.Ke2 c5
+40.b3 Kd5 41.h4 gxh3 42.gxh3 Kd4 43.Rh4+ Kc3 44.Rh5 Kd4 45.Kd2 Nf3+ 46.Kd1 Ne5
+47.Kc2 Nc6 48.Kb2 Nb4 49.Rh4+ Kd5 50.Rxb4 cxb4 51.Kc2 Kd4 52.Kd2 Ke5 53.Kd3
+Kf4 54.Kd4 Kg3 55.Kc5 Kxh3 56.Kxb4 Kg4 57.Kxb5 Kf5 58.Kc6 Ke6 59.b4 Ke7 60.Kc7
+1-0
