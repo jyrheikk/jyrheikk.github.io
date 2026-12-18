@@ -455,7 +455,19 @@ Rb2+ 29.Kg3 Nxc5 30.Rxc4 Nd3 31.Ra4 1/2-1/2
 
 1.d4 Nf6 2.Bf4 g6 3.e3 Bg7 4.Nf3 d5 5.Nbd2 O-O 6.c3 Nc6 7.Bd3 Bg4 8.h3 Bxf3
 9.Nxf3 Nd7 10.h4 e5 11.dxe5 Ndxe5 12.h5 Nxf3+ 13.Qxf3 g5 14.h6 Be5 15.Qg4 f5
-16.Qxg5+ Qxg5 17.Bxg5 f4 18.O-O-O fxe3 19.Bxe3 Ne7 20.Rh5 Bf4 21.Bxf4 Rxf4
-22.Rg5+ Ng6 23.Bxg6 hxg6 24.Rxg6+ Kh7 25.Re6 Rxf2 26.Rxd5 Rxg2 27.Rd7+ Kh8
-28.Ree7 Rc8 29.Rxc7 Rxc7 30.Rxc7 b6 31.Rxa7 Rg6 32.h7 Rg7 33.Rxg7 Kxg7 34.Kc2
-Kxh7 35.Kd3 Kg7 36.Kc4 1-0
+(15...f6) 16.Qxg5+ Qxg5 17.Bxg5 f4 18.O-O-O fxe3 19.Bxe3 Ne7 20.Rh5 Bf4
+21.Bxf4 Rxf4 22.Rg5+ Ng6 23.Bxg6 hxg6 24.Rxg6+ Kh7 25.Re6 Rxf2 26.Rxd5 Rxg2
+27.Rd7+ Kh8 28.Ree7 Rc8 29.Rxc7 Rxc7 30.Rxc7 b6 31.Rxa7 Rg6 32.h7 Rg7 33.Rxg7
+Kxg7 34.Kc2 Kxh7 35.Kd3 Kg7 36.Kc4 1-0
+
+[Event "Lauttasaari Classical Training Game"]
+[Site "Helsinki FIN"]
+[Date "2026.12.16"]
+[Round "6"]
+[White "Alanko, Heikki"]
+[Black "Drost, Robert"]
+[Result "0-1"]
+
+1.e3 c6 2.d4 d5 3.Nf3 Bg4 4.Be2 e6 5.h3 Bh5 6.O-O Bd6 7.Nbd2 Nd7 8.b3 Ne7 9.c4
+b6 10.g4 Bg6 11.Nh4 h5 12.Nxg6 Nxg6 13.gxh5 Qh4 (13...Qg5+) 14.Bg4 f5 15.Nf3
+Qf6 16.hxg6 fxg4 17.Ne5 Qh4? (17...Nxe5) 18.Qxg4 Qxh3 19.f4?? Qh2# 0-1
